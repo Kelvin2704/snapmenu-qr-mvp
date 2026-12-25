@@ -1,0 +1,37 @@
+1:"$Sreact.fragment"
+2:"/snapmenu-qr-mvp/_next/static/chunks/12zzghlqdi8c5.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"/snapmenu-qr-mvp/_next/static/chunks/3ja_qqk8i0j6g.js"
+e:"/snapmenu-qr-mvp/_next/static/chunks/3k_ow35v0_uau.js"
+f:"/snapmenu-qr-mvp/_next/static/chunks/0ll565uqq03hj.js"
+10:"PublicMenuClient"
+11:I[50370,["$2","$d","$e","$f"],"$10"]
+17:"ViewportBoundary"
+18:I[97367,["$2"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$2"],"$19"]
+1b:"$Sreact.suspense"
+1c:I[27201,["$2"],"IconMark"]
+:HL["/snapmenu-qr-mvp/_next/static/chunks/0b4r75n2ukbp6.css","style"]
+6:X
+9:X
+9:C
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L11",null,{"menu":{"shop":{"id":"11111111-1111-4111-8111-111111111111","owner_id":"demo-owner-001","name":"Phở Cổ Hà Nội — Chi Nhánh Quận 1","slug":"pho-co-ha-noi","phone":"0907123000","created_at":"2026-12-25T00:00:00.000Z"},"categories":[{"id":"21111111-1111-4111-8111-111111111111","shop_id":"11111111-1111-4111-8111-111111111111","name":"Phở Bò Truyền Thống","sort_order":0,"items":[{"id":"31111111-1111-4111-8111-111111111101","category_id":"21111111-1111-4111-8111-111111111111","name":"Phở Tái Nạm Gầu","price":"65.000đ","description":"Nước dùng ninh xương bò 12 tiếng, hành trần thơm","is_available":true,"sort_order":0},{"id":"31111111-1111-4111-8111-111111111102","category_id":"21111111-1111-4111-8111-111111111111","name":"Phở Đặc Biệt (Full Topping)","price":"85.000đ","description":"Tái, nạm, gầu, gân, bò viên & trứng chần","is_available":true,"sort_order":1},{"id":"31111111-1111-4111-8111-111111111103","category_id":"21111111-1111-4111-8111-111111111111","name":"Phở Bò Viên","price":"55.000đ","description":"Bò viên gân dai giòn nhà làm","is_available":false,"sort_order":2}]},{"id":"21111111-1111-4111-8111-111111111112","shop_id":"11111111-1111-4111-8111-111111111111","name":"Món Kèm & Quẩy","sort_order":1,"items":[{"id":"31111111-1111-4111-8111-111111111104","category_id":"21111111-1111-4111-8111-111111111112","name":"Quẩy Giòn (Đĩa 3 cái)","price":"12.000đ","description":"Chiên mới mỗi sáng","is_available":true,"sort_order":0},{"id":"31111111-1111-4111-8111-111111111105","category_id":"21111111-1111-4111-8111-111111111112","name":"Chén Thịt Tái / Trứng Chần","price":"25.000đ","description":null,"is_available":true,"sort_order":1}]},{"id":"21111111-1111-4111-8111-111111111113","shop_id":"11111111-1111-4111-8111-111111111111","name":"Đồ Uống Giải Nhiệt","sort_order":2,"items":[{"id":"31111111-1111-4111-8111-111111111106","category_id":"21111111-1111-4111-8111-111111111113","name":"Trà Đá Thơm","price":"5.000đ","description":null,"is_available":true,"sort_order":0},{"id":"31111111-1111-4111-8111-111111111107","category_id":"21111111-1111-4111-8111-111111111113","name":"Sữa Đậu Nành Lá Dứa","price":"18.000đ","description":"Ít đường, nấu mỗi ngày","is_available":true,"sort_order":1}]}]}}],["$L12","$L13","$L14"],"$L15"]}],"p":"$@16","v":null,"s":"$6"}}]]
+a:[["children",{"s":{"n":"slug","t":"d","k":"pho-co-ha-noi","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$9","s":"$6"},"c":"$Qc"}]]
+7:[["children",{"s":"m","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@8","v":"$9","s":"$6"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/snapmenu-qr-mvp/_next/static/chunks/0b4r75n2ukbp6.css","precedence":"next"}],["$","script","script-0",{"src":"/snapmenu-qr-mvp/_next/static/chunks/12zzghlqdi8c5.js","async":true}]],["$","html",null,{"lang":"vi","suppressHydrationWarning":true,"className":"i6xtVG_variable U-u21G_variable","children":["$","body",null,{"className":"min-h-screen antialiased selection:bg-[#C84B31]/20 selection:text-[#C84B31]","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]}]]}],"p":"$@5","v":null,"s":"$6"},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"SnapMenu QR — Tạo Web Menu & Mã QR từ ảnh chụp trong 30 giây"}],["$","meta","1",{"name":"description","content":"Biến ảnh chụp hoặc PDF bảng giá, menu lộn xộn thành trang web menu tối ưu điện thoại và mã QR in tại bàn. Chủ tiệm tự sửa giá trong 10 giây."}],["$","meta","2",{"property":"og:title","content":"SnapMenu QR — Web Menu Mobile-First & Mã QR cho Chủ Tiệm"}],["$","meta","3",{"property":"og:description","content":"Chụp ảnh menu cũ, AI tự bóc tách thành trang web sạch đẹp + mã QR gửi Zalo cho khách."}],["$","meta","4",{"property":"og:locale","content":"vi_VN"}],["$","meta","5",{"property":"og:type","content":"website"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"SnapMenu QR — Web Menu Mobile-First & Mã QR cho Chủ Tiệm"}],["$","meta","8",{"name":"twitter:description","content":"Chụp ảnh menu cũ, AI tự bóc tách thành trang web sạch đẹp + mã QR gửi Zalo cho khách."}],["$","link","9",{"rel":"icon","href":"/snapmenu-qr-mvp/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","link","10",{"rel":"icon","href":"/snapmenu-qr-mvp/icon.svg?icon.2nl_28j-ek57m.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1c","11",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1d","v":null,"s":"$6"}},"u":"$@1e","b":"hUvrzXmH8EYAZSrNNY2lg"}
+1f:I[97367,["$2"],"OutletBoundary"]
+12:["$","script","script-0",{"src":"/snapmenu-qr-mvp/_next/static/chunks/3ja_qqk8i0j6g.js","async":true}]
+13:["$","script","script-1",{"src":"/snapmenu-qr-mvp/_next/static/chunks/3k_ow35v0_uau.js","async":true}]
+14:["$","script","script-2",{"src":"/snapmenu-qr-mvp/_next/static/chunks/0ll565uqq03hj.js","async":true}]
+15:["$","$L1f",null,{"children":["$","$1b",null,{"name":"Next.MetadataOutlet","children":"$@20"}]}]
+6:300
+20:null
+1e:true
+6:C
+b:"$undefined"
+8:"$undefined"
+5:"$undefined"
+1d:"$undefined"
+16:"$undefined"

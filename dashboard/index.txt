@@ -1,0 +1,39 @@
+1:"$Sreact.fragment"
+2:"/snapmenu-qr-mvp/_next/static/chunks/12zzghlqdi8c5.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+8:I[47257,["$2"],"ClientPageRoot"]
+9:"/snapmenu-qr-mvp/_next/static/chunks/27ripu_fq-cqd.js"
+a:"/snapmenu-qr-mvp/_next/static/chunks/0bl80m21bjfi2.js"
+b:"/snapmenu-qr-mvp/_next/static/chunks/2ud2-rq3ov081.js"
+c:"/snapmenu-qr-mvp/_next/static/chunks/3k_ow35v0_uau.js"
+d:I[30257,["$2","$9","$a","$b","$c"],"default"]
+10:I[97367,["$2"],"OutletBoundary"]
+11:"$Sreact.suspense"
+13:"ViewportBoundary"
+14:I[97367,["$2"],"$13"]
+16:"MetadataBoundary"
+17:I[97367,["$2"],"$16"]
+19:I[68027,["$2"],"default",1]
+:HL["/snapmenu-qr-mvp/_next/static/chunks/0b4r75n2ukbp6.css","style"]
+:HL["/snapmenu-qr-mvp/_next/static/media/25d341d5876d8ede-s.p.2wu4yy186g04j.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/snapmenu-qr-mvp/_next/static/media/6ac706d910f2bd04-s.p.25pbmqxk8u2s7.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/snapmenu-qr-mvp/_next/static/media/6bf0d8dd0c866b9f-s.p.10uaeld2xxvpt.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/snapmenu-qr-mvp/_next/static/media/77d9a04c69f7b11b-s.p.1uklb5el4zgvl.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/snapmenu-qr-mvp/_next/static/media/7e114457660b62ed-s.p.36fqqi66-3tjb.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/snapmenu-qr-mvp/_next/static/media/7f1976624c2b6255-s.p.1hvvd1t-trplq.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/snapmenu-qr-mvp/_next/static/media/83940f62350fcaa7-s.p.13y-iz2lazqtb.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/snapmenu-qr-mvp/_next/static/media/9a321a2c78eff0b5-s.p.1bkzbscqrt8rl.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/snapmenu-qr-mvp/_next/static/media/b4fb5dfe9580f890-s.p.1zvg0ggiaivzo.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/snapmenu-qr-mvp/_next/static/media/dd018b41519c2d93-s.p.2g-0we2o5_ngd.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+6:X
+7:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$L8",null,{"Component":"$d","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@e","$@f"]}}],[["$","script","script-0",{"src":"/snapmenu-qr-mvp/_next/static/chunks/27ripu_fq-cqd.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/snapmenu-qr-mvp/_next/static/chunks/0bl80m21bjfi2.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/snapmenu-qr-mvp/_next/static/chunks/2ud2-rq3ov081.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/snapmenu-qr-mvp/_next/static/chunks/3k_ow35v0_uau.js","async":true,"nonce":"$undefined"}]],["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":false,"v":null}}]]
+5:[["children",{"s":"dashboard","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$6"},"c":"$Q7"}]]
+0:{"P":null,"c":["","dashboard",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/snapmenu-qr-mvp/_next/static/chunks/0b4r75n2ukbp6.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/snapmenu-qr-mvp/_next/static/chunks/12zzghlqdi8c5.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"vi","suppressHydrationWarning":true,"className":"i6xtVG_variable U-u21G_variable","children":["$","body",null,{"className":"min-h-screen antialiased selection:bg-[#C84B31]/20 selection:text-[#C84B31]","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],"p":false,"v":null},"c":"$Q5"},"h":{"r":["$","$1","h",{"children":[null,["$","$L14",null,{"children":"$L15"}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":"$L18"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$19",[["$","link","0",{"rel":"stylesheet","href":"/snapmenu-qr-mvp/_next/static/chunks/0b4r75n2ukbp6.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"hUvrzXmH8EYAZSrNNY2lg"}
+6:C
+e:{}
+f:"$7:0:1:d:r:props:children:0:props:serverProvidedParams:params"
+15:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+1a:I[27201,["$2"],"IconMark"]
+12:null
+18:[["$","title","0",{"children":"SnapMenu QR — Tạo Web Menu & Mã QR từ ảnh chụp trong 30 giây"}],["$","meta","1",{"name":"description","content":"Biến ảnh chụp hoặc PDF bảng giá, menu lộn xộn thành trang web menu tối ưu điện thoại và mã QR in tại bàn. Chủ tiệm tự sửa giá trong 10 giây."}],["$","meta","2",{"property":"og:title","content":"SnapMenu QR — Web Menu Mobile-First & Mã QR cho Chủ Tiệm"}],["$","meta","3",{"property":"og:description","content":"Chụp ảnh menu cũ, AI tự bóc tách thành trang web sạch đẹp + mã QR gửi Zalo cho khách."}],["$","meta","4",{"property":"og:locale","content":"vi_VN"}],["$","meta","5",{"property":"og:type","content":"website"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"SnapMenu QR — Web Menu Mobile-First & Mã QR cho Chủ Tiệm"}],["$","meta","8",{"name":"twitter:description","content":"Chụp ảnh menu cũ, AI tự bóc tách thành trang web sạch đẹp + mã QR gửi Zalo cho khách."}],["$","link","9",{"rel":"icon","href":"/snapmenu-qr-mvp/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","link","10",{"rel":"icon","href":"/snapmenu-qr-mvp/icon.svg?icon.2nl_28j-ek57m.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1a","11",{}]]
